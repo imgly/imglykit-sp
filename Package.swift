@@ -10,7 +10,7 @@ let package = Package(
   targets: [
     .binaryTarget(
         name: "ImglyKit", 
-        url: "https://releases.photoeditorsdk.com/ios/ImglyKit-11.10.6.xcframework.zip", 
-        checksum: "bf2d611f0c4ae5fb4375fd83fbd06b97eb6bb822603426791dde930799ce9c16"),
+        url: "https://releases.photoeditorsdk.com/ios/ImglyKit-11.10.7.xcframework.zip", 
+        checksum: "7131ca843eab105919f7fb1db6bf00db4b17e529f42ecf1aa77c4ebff7a3d198"),
   ]
 )
